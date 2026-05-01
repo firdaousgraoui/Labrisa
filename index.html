@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Brisa Food - Errachidia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        h1, h2 { font-family: 'Playfair Display', serif; }
+        body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+        .gold-text { color: #D4AF37; }
+        .gold-bg { background-color: #D4AF37; }
+        .gold-border { border-color: #D4AF37; }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-black text-gray-200 overflow-x-hidden">
+
+    <header class="hero-bg h-[80vh] flex flex-col justify-center items-center text-center px-6 relative border-b-4 gold-border">
+        <h1 class="text-6xl font-extrabold gold-text tracking-tighter mb-4">LA BRISA</h1>
+        <p class="text-2xl font-black text-white mb-10 tracking-widest uppercase">Eat & Drink</p>
+        <div class="space-y-4">
+            <p class="text-xl text-gray-300">Bghiti takol mzyan? <span class="gold-text font-bold">La Brisa 7dak!</span></p>
+            <a href="#menu" class="inline-block gold-bg text-black font-bold px-10 py-4 rounded-full text-lg shadow-2xl transform hover:scale-110 transition duration-300">Découvrir le Menu</a>
+        </div>
+    </header>
+
+    <section class="py-20 px-6 text-center bg-gray-950">
+        <h2 class="text-3xl font-black gold-text mb-12">Chno kan9dmo lik?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+            <div class="bg-black p-8 rounded-3xl shadow-2xl border gold-border transform hover:-translate-y-3 transition duration-300">
+                <span class="text-5xl mb-6 block">🍔</span>
+                <h3 class="text-xl font-bold text-white mb-2">Les Plats Familiaux</h3>
+                <p class="text-gray-400">Dakchi dl’famila, <span class="gold-text">bnin o bzaf!</span></p>
+            </div>
+            <div class="bg-black p-8 rounded-3xl shadow-2xl border gold-border transform hover:-translate-y-3 transition duration-300">
+                <span class="text-5xl mb-6 block">⚡</span>
+                <h3 class="text-xl font-bold text-white mb-2">Service Rapide</h3>
+                <p class="text-gray-400">Makan’3tloch 3lik, <span class="gold-text">order o ghadi iwaslk.</span></p>
+            </div>
+            <div class="bg-black p-8 rounded-3xl shadow-2xl border gold-border transform hover:-translate-y-3 transition duration-300">
+                <span class="text-5xl mb-6 block">🌟</span>
+                <h3 class="text-xl font-bold text-white mb-2">Ambiance Luxe</h3>
+                <p class="text-gray-400">Blasa n9iya, <span class="gold-text">t’mzk m3a rask.</span></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-24 px-6 max-w-5xl mx-auto text-right">
+        <h2 class="text-4xl font-black text-center text-white mb-16">Le Menu Mofadal <span class="gold-text">(TOP)</span></h2>
+        <div class="space-y-8">
+            <div class="bg-gray-950 p-8 rounded-3xl flex justify-between items-center border-l-8 gold-border shadow-xl">
+                <span class="text-3xl font-black gold-text">70 DH</span>
+                <div>
+                    <h3 class="text-2xl font-bold text-white">Spécial La Brisa <span class="text-sm gold-text">(Menu)</span></h3>
+                    <p class="text-gray-500">Un mélange unique <span class="gold-text">ghadi i7m9k!</span></p>
+                </div>
+            </div>
+             <div class="bg-gray-950 p-8 rounded-3xl flex justify-between items-center border-l-8 gold-border shadow-xl">
+                <span class="text-3xl font-black gold-text">55 DH</span>
+                <div>
+                    <h3 class="text-2xl font-bold text-white">Le Grand Burger</h3>
+                    <p class="text-gray-500">Du vrai goût, <span class="gold-text">machi ay burger.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 text-center">
+        <div class="bg-gray-950 p-16 rounded-[4rem] border-4 gold-border shadow-2xl relative overflow-hidden">
+            <div class="absolute inset-0 gold-bg opacity-10"></div>
+            <h2 class="text-4xl font-black text-white mb-6 relative z-10">Chno tsity? <span class="gold-text">Order daba!</span></h2>
+            <p class="text-xl text-gray-300 mb-10 relative z-10">Ana 7bibtk, o bghit lik <span class="gold-text">l’bnin!</span> 😋</p>
+            <a href="https://wa.me/212690116391?text=Salam La Brisa, bghit n’order mn site" class="relative z-10 inline-flex items-center gap-4 gold-bg text-black px-12 py-5 rounded-2xl text-2xl font-black shadow-2xl hover:scale-110 transition duration-300">
+                <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.438 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                Order par WhatsApp
+            </a>
+            <p class="mt-8 text-gray-500 text-sm">Errachidia | <span class="gold-text">0690116391</span></p>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-700 bg-gray-950 border-t-2 gold-border">
+        <p class="gold-text font-bold">LA BRISA FOOD © 2026</p>
+        <p class="text-sm">Created by Firdaws Digital</p>
+    </footer>
+
+</body>
+</html>
